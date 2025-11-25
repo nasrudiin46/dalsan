@@ -1,0 +1,559 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+.background{
+    background-image: url(https://images.pexels.com/photos/33220017/pexels-photo-33220017.jpeg?_gl=1*17mazh9*_ga*MTUwNDQ0NjI4OC4xNzYwODc2ODAy*_ga_8JE65Q40S6*czE3NjIyOTI4NTIkbzI1JGcxJHQxNzYyMjkyOTYzJGoyMiRsMCRoMA..);
+    background-size: cover;
+    height:100vh;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    
+    
+}
+
+.container i{
+    font-size: 2em;
+    color: white;
+}
+
+.header ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    font-size: 1.9em;
+
+}
+
+.container li{
+    color: black;
+}
+
+.container button{
+    padding: 7px 15px;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 10px;
+    color: white;
+}
+
+.hero_section{
+    text-align: center;
+    padding-top: 70px ;
+}
+
+.hero_section h2{
+    font-size: 1em;
+}
+
+.hero_section h1{
+    font-size: 4em;
+}
+
+.hero_section p{
+    width: 450px;
+    text-align: center;
+    margin-left: 30%;
+    font-size: 15px;
+}
+
+.text_box{
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+    background-color: rgb(186, 194, 201);
+    width: 70%;
+    border-radius: 20px;
+    margin-left: 16%;
+
+}
+
+.box{
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+}
+
+.box i{
+    margin-top: 7px;
+}
+
+hr{
+    margin-top: 3px;
+}
+
+.btnserch button{
+    background-color: rgb(47, 47, 114);
+    padding: 7px 20px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    margin-top: 25px;
+}
+
+.icons{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+    color: white;
+    font-size: 2em;
+}
+
+.popular{
+    text-align: center;
+    color: rgb(47, 47, 114);
+    margin-top: 80px;
+    margin-bottom: 30px;
+}
+
+.destinations{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 60px;
+}
+
+.image_left img{
+    width: 250px;
+    height: 40vh;
+    border-radius: 20px;
+}
+
+
+.image_centar h1{
+    margin-top: 150px;
+
+}
+
+.image_centar p{
+    width: 300px;
+
+}
+
+.destinations i{
+    color:rgb(47, 47, 114);
+}
+
+
+.image_centar button{
+    margin-top: 25px;
+    padding: 5px 10px ;
+    background-color:  rgb(47, 47, 114);
+    border: none;
+    color: white;
+    border-radius: 10px;
+   
+    
+}
+
+
+.image_centar .centerbtn{
+    background-color: transparent;
+    border: 1px solid rgb(47, 47, 114) ;
+    margin-left: 40px;
+}
+
+
+.image_centar{
+    background-image: url(4e8dc95ccd740f67d5de922dafb4e72d0bc4808d.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 60vh;
+    color: white;
+    font-weight: 700;
+    padding-left: 10px;
+    border-radius: 20px;
+
+}
+
+.image_right img{
+    width: 250px;
+    height: 40vh;
+    border-radius: 20px;
+    
+}
+
+.image_right p{
+    margin-top: 10px;
+}
+
+.service{
+    display: flex;
+    justify-content: center;
+    padding-left: 105px;
+    margin-top: 90px;
+    background-color: rgb(229, 236, 236);
+    margin-bottom: 20px;
+}
+
+
+.smile{
+    padding: 30px 10px;
+}
+
+.smile p{
+   width:90%;
+   font-size: 1.5em;
+   margin-top: 12px;
+}
+
+
+.smile img{
+    width: 60px;
+}
+
+.smile h1{
+    font-size: 1.6em;
+}
+
+
+.smile i{
+    margin-left: 70px;
+    font-size: 2em;
+    margin-bottom: 8px;
+    color: rgb(47, 47, 114);
+}
+
+.top{
+    text-align: center;
+    margin-top: 50px;
+    color: rgb(47, 47, 114);
+}
+
+.top p{
+    margin-top: 9px;
+}
+
+
+.hotels{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 60px;
+}
+
+.hotelone{
+    margin: 20px;
+}
+
+
+.hotelone #caption{
+   height: 38vh;
+}
+
+
+.hotelone .kalar{
+    font-size: 1.2em;
+}
+
+.hotelone #hot{
+    height: 38vh;
+}
+
+
+.hotelone img{
+    width: 300px;
+    border-radius: 30px;
+    
+}
+
+
+.hotelone h1{
+    margin-top: 30px;
+    font-size: 1.7em;
+
+}
+
+.hotelone .star{
+    margin-top: 15px;
+}
+
+
+.hotelone h2{
+    margin-top: 10px;
+}
+
+.hotelone h3{
+    margin-top: 10px;
+    color:rgb(47, 47, 114) ;
+}
+
+
+.star{
+    display: flex;
+}
+
+.star i{
+    color:orange;
+}
+
+.hotelone .from{
+    color: rgb(47, 47, 114);
+}
+
+.our_gallery{
+    text-align: center;
+    color: rgb(47, 47, 114);
+    margin-bottom: 20px;
+}
+
+.our_gallery p{
+    margin-top: 6px;
+}
+
+.gallery img{
+    width: 90%;
+    height: 80vh;
+    border-radius: 18px;
+    margin-left: 70px;
+    margin-bottom: 20px;
+}
+
+.gallery_image{
+    display: flex;
+    justify-content: center;
+    gap: 43px;
+}
+
+.gallery_image img{
+    width: 250px;
+    border-radius: 20px;
+    height: 40vh;
+    margin-bottom: 20px;
+}
+
+.today{
+    background-image: url(b18faec1134bef90271d4f35ab89707dbb1dd654.jpg);
+    background-size: cover;
+    height: 80vh;
+    padding: 20px 50px;
+    border-radius: 20px;
+    margin-top: 30px;
+    margin: 50px;
+    width:85%;
+    color: white;
+}
+
+
+.today h2{
+    margin-top: 120px;
+}
+
+
+.today h1{
+    margin-top: 30px;
+    font-size: 4em;
+}
+
+.today p{
+    margin-top: 10px;
+    width: 300px;
+}
+
+.today button{
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: rgb(47, 47, 114);
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+
+.testimonials{
+    margin-top: 90px;
+    margin-left: 50px;
+}
+
+.testimonials h1{
+    color:rgb(47, 47, 114) ;
+}
+
+.Clients_image img{
+    width: 7%;
+    border-radius: 50%;
+    border: 3px solid rgb(47, 47, 114)  ;
+    padding: 7px 7px;
+    height: 2%;
+}
+
+
+
+.Clients{
+    margin-left: 35%;
+    margin-bottom: 10px;
+    border: 2px solid rgb(47, 47, 114) ;
+    width: 399px;
+    padding: 30px 50px;
+}
+
+
+.Clients_image{
+    display: flex;
+    gap: 20px;
+}
+
+
+.Clients p{
+    width: 350px;
+    font-size: 15px;
+}
+
+.Blog{
+    text-align: center;
+    color: rgb(47, 47, 114);
+    margin-top: 40PX;
+}
+
+.Blog p{
+    margin-top: 10px;
+}
+
+#novem{
+    width: 8%;
+    height: 8%;
+    margin-top: 12px ;
+    border: 3px solid white;
+
+
+
+}
+
+.left_footer_image h2{
+    width: 200px;
+    margin-top: 30px;
+
+}
+
+#clas3{
+    border: 1px solid white;
+    width: 50% ;
+    margin-top: 20px;
+    padding: 0px 10px;
+}
+
+
+.left_footer_image h1{
+    margin-top: 120px;
+}
+
+
+
+#clas3 h1{
+    font-size: 1em;
+    margin-top: 20px;
+}
+
+
+#clas3 .somali{
+    margin-left: 20px;
+}
+
+.left_footer_image{
+    background-image: url(d4727c3139b07d6bc4a62a5107c199d0bda7b79e.jpg);
+    width: 100%;
+    height: 70vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    border-radius: 10px;
+}
+
+
+.travelone{
+    padding: 0px 20px;
+}
+
+
+.footer_image{
+    display: flex;
+    justify-content:space-between ;
+    padding: 30px 60px;
+    gap: 30px;
+    
+}
+
+.guide{
+    background-image: url(169a296941f6eb85a8f955d5323564d064145109.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 33vh;
+    width: 95%;
+    border-radius: 10px;
+    padding: 0px 20px;
+}
+
+.guide p{
+    padding-top: 50px;
+    color: rgb(243, 234, 234);
+}
+
+.right_footer_image .guide h1{
+    width:250px;
+    font-size: 1.1em;
+    color: white;
+}
+
+
+.inspiration{
+    background-image: url(a43922e7791eb9508e50028dab8309385a87904f.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 33vh;
+    width: 95%;
+    margin-top: 20px;
+    border-radius: 10px;
+    padding: 0px 20px;
+}
+
+
+
+.inspiration p{
+    padding-top: 90px;
+    color: rgb(177, 173, 173);
+}
+
+.inspiration h1{
+    width: 200px;
+    color: white;
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+.footer{
+    background-color:rgb(47, 47, 114) ;
+    color: white;
+}
+
+
+.container_footer ul li{
+    color: white;
+
+}
+
+.container_footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 40px;
+    margin-bottom: 10px;
+}
+
+
+.last_footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 50px;
+}
+
+.container_footer i{
+    font-size: 2em;
+}
+
+hr{
+    width: 80%;
+    margin-left: 10%;
+}

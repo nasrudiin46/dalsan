@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+.background{
+    background-image: url(https://images.pexels.com/photos/34634731/pexels-photo-34634731.jpeg?_gl=1*1l972tm*_ga*MTUwNDQ0NjI4OC4xNzYwODc2ODAy*_ga_8JE65Q40S6*czE3NjI1NDk2NzQkbzM0JGcxJHQxNzYyNTQ5ODk1JGo0MSRsMCRoMA..);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+}
+
+
+.des{
+    text-align: center;
+    font-size: 10em;
+    margin-top: 70px;
+    color: white;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    
+    
+}
+
+.container i{
+    font-size: 2em;
+    color: white;
+}
+
+.header ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    font-size: 1.9em;
+
+}
+
+.container li{
+    color: black;
+}
+
+.container button{
+    padding: 7px 15px;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 10px;
+    color: white;
+}
+
+
+.contact_image img{
+    width: 90%;
+    height: 85vh;
+    padding: 80px 60px;
+}
+
+
+.get{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 60px;
+    margin-bottom: 40px;
+}
+
+
+input{
+    border: 1px solid rgb(47, 47, 114);
+
+}
+
+
+.message{
+    width: 335px;
+    padding: 10px;
+    height: 20vh;
+    border: 1px solid rgb(47, 47, 114);
+
+}
+
+#name{
+    padding: 5px 10px ;
+    width: 335px;
+}
+
+
+#email{
+    padding: 6px 6px;
+    border: 1px solid rgb(47, 47, 114);
+}
+
+
+.left_get h1{
+    margin-bottom: 14px;
+}
+
+.left_get button{
+    padding: 4px 10px;
+    background-color: rgb(47, 47, 114);
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.location{
+    display: flex;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+
+.location i{
+    font-size: 2em;
+}
+
+.location p{
+    font-size: 1.3em;
+    margin-top: 8px;
+    color: rgb(47, 47, 114)
+}
+
+.right_get .send h1{
+    font-size: 13px;
+
+}
+
+
+#sent i{
+    font-size: 2.8em;
+}
+
+
+.footer{
+    background-color:rgb(47, 47, 114) ;
+    color: white;
+}
+
+
+.container_footer ul li{
+    color: white;
+
+}
+
+.container_footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 40px;
+    margin-bottom: 10px;
+}
+
+
+.last_footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 50px;
+}
+
+.container_footer i{
+    font-size: 2em;
+}
+
+hr{
+    width: 80%;
+    margin-left: 10%;
+}
+
+
+
